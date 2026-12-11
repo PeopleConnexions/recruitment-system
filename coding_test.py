@@ -445,7 +445,7 @@ def page_register(supabase):
                 return
 
             # Check if already registered
-            existing = supabase.table("test_candidates").select("id, status").eq("email", email.strip().lower()).execute()
+            exexisting = supabase.table("test_candidates").select("id, status").eq("email", email.strip().lower()).execute()
             if existing.data:
                 st.error("This email is already registered. Contact admin if you need a reset.")
                 return
